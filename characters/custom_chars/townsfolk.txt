@@ -17,6 +17,10 @@ Name: Surveyor
 Ability: Each night, you learn how many steps to the nearest living minion. If
 there are none, this info is arbitrary.
 
+Name: Surveyor
+Ability: Each night, choose a number. You learn if the demon is more or less
+steps away. If exact, this info is arbitrary.
+
 Name: Proctor
 Ability: Each night, you learn how many evil players voted today.
 Notes: Cares about votes, can detect if someone has been turned evil if all
@@ -29,3 +33,13 @@ you become that character instead.
 Name: Ascetic
 Ability: Each night, choose a player: when you choose an Outsider, you both
 lose your abilities.
+
+Name: Standard Bearer
+Ability: On your first day, publicly choose a player and guess
+their character: if correct, they can't die
+Notes: meant to be like Juggler, something multiple people would claim day 1
+to cover for the real one
+
+Name: Mentor
+Ability: You start knowing an out of play Townsfolk. When you die at night,
+a good player becomes that role.

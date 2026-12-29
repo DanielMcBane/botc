@@ -18,3 +18,11 @@ Notes: designed by albia and/or zach
 Name: Pale Rider
 Ability: Each night, choose a player: they die. If you choose a dead Outsider,
 their alive good neighbors die [+0 or +1 Outsider]
+
+Name: Vengeful Spirit
+Ability: Each night*, choose a player: they die. If a minion was executed
+today, choose two players.
+
+Name: Bacchanalist
+Ability: Each night*, choose a player: they die. Once per game at night, you
+may choose to poison all Townsfolk until dusk.
